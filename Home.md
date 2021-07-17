@@ -1,6 +1,8 @@
 # Welcome to the "Touwa" API Wiki!
 This wiki will contain all of the endpoints available in this API and instructions that will help you use this API.
 
+## [Normal API Response](./Normal_API_Response)
+
 ## Currently available endpoints
 * [/comics/latest](./comics/latest)
 * [/comics/:id](./comics/id)
