@@ -20,3 +20,9 @@ Want to report some issues? [Click here](https://www.github.com/LilShieru/Touwa/
 * This is **NOT** an official API for HentaiVN.tv. Using this API can make you **STRICTLY** breach HentaiVN's Terms of Service. **You are responsible for what you're doing.** I'm not responsible for any consequences such as being banned from the website or anything caused by using this API.
 * This API **only** supports getting information from the website. Authentication will **NOT** be implemented in this API, so any features requires logging in won't be added.
 * You'd better set up the API yourself, and don't abuse both HentaiVN.tv website and this demo API website.
+
+---------------------------
+
+Made with <3 by Meir/Nico Levianth/LilShieru.
+
+Copyright (C) 2016-2021 HentaiVN.tv. All rights reserved.
