@@ -1,4 +1,4 @@
 Available endpoints in the `comics` part:
-* [/comics/latest](./comics-latest)
-* [/comics/:id](./comics-id)
-* [/comics/:id/chapters](./comics-id-chapters)
+* [/comic/latest](./comic-latest)
+* [/comic/:id](./comic-id)
+* [/comic/:id/chapters](./comic-id-chapters)
