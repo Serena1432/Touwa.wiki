@@ -11,6 +11,8 @@
 
 This parameters table only explain objects in the `data` object. For the parent object response parameters, go to the [Normal API Response](https://www.github.com/LilShieru/Touwa/wiki/Normal-API-Response) page.
 
+The parameters with the (*) mark means that these parameters are optional.
+
 | Name | Type | Description |
 | --- | --- | --- |
 | name | `string` | The name of the comic. |
