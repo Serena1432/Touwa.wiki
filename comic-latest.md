@@ -1,4 +1,4 @@
-# `GET` /comics/latest
+# `GET` /comic/latest
 
 * **Description:** Get 10 latest comics from the website.
 * **Request Parameters/Queries**: None.
