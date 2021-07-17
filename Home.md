@@ -4,9 +4,9 @@ This wiki will contain all of the endpoints available in this API and instructio
 ## [Normal API Response](./Normal-API-Response)
 
 ## Currently available endpoints
-* [/comics/latest](./comics-latest)
-* [/comics/:id](./comics-id)
-* [/comics/:id/chapters](./comics-id-chapters)
+* [/comic/latest](./comic-latest)
+* [/comic/:id](./comic-id)
+* [/comic/:id/chapters](./comic-id-chapters)
 * [/read/:code](./read-code)
 
 ## Demo API
