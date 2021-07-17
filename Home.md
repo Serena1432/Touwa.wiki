@@ -1,0 +1,22 @@
+# Welcome to the "Touwa" API Wiki!
+This wiki will contain all of the endpoints available in this API and instructions that will help you use this API.
+
+## Currently available endpoints
+* [/comics/latest](./comics/latest)
+* [/comics/:id](./comics/id)
+* [/comics/:id/chapters](./comics/id/chapters)
+* [/read/:code](./comics/read/code)
+
+## Demo API
+You can use the demo version of this API in this website:
+
+**API Path:** `https://touwaapi.glitch.me`<br>
+**API Version:** `v1.0.0`
+
+Want to report some issues? [Click here](https://www.github.com/LilShieru/Touwa/issues/new).
+
+## Notice
+
+* This is **NOT** an official API for HentaiVN.tv. Using this API can make you **STRICTLY** breach HentaiVN's Terms of Service. **You are responsible for what you're doing.** I'm not responsible for any consequences such as being banned from the website or anything caused by using this API.
+* This API **only** supports getting information from the website. Authentication will **NOT** be implemented in this API, so any features requires logging in won't be added.
+* You'd better set up the API yourself, and don't abuse both HentaiVN.tv website and this demo API website.
