@@ -29,7 +29,6 @@ The parameters with the (*) mark means that these parameters are optional.
 | other_parts (*) | `array(object)` | - `other_parts.name (string)`: The other part comic name.<br>- `doujins.link (string)`: The URL leads to other part comic page. |
 | download_link (*) | `string` | The comic's download URL. |
 | group_external_link (*) | `string` | The external URL of the translation group. |
-| download_link (*) | `string` | The comic's download URL. |
 | co_uploader (*) | `object` | - `co_uploader.name (string)`: The name of the co-uploader.<br>- `co_uploader.link (string)`: The URL leads to profile page of the co-uploader. |
 | likes | `integer` | The comic's current likes. |
 | dislikes | `integer` | The comic's current dislikes. |
