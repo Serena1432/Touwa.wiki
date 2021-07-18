@@ -11,6 +11,7 @@ This wiki will contain all of the endpoints available in this API and instructio
 * [/author/:name](./author-name)
 * [/character/:name](./character-name)
 * [/doujin/:name](./doujin-name)
+* [/tag/:tag](./tag-tag)
 
 ## Demo API
 You can use the demo version of this API in this website:
