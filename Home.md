@@ -8,6 +8,7 @@ This wiki will contain all of the endpoints available in this API and instructio
 * [/comic/:id](./comic-id)
 * [/comic/:id/chapters](./comic-id-chapters)
 * [/read/:code](./read-code)
+* [/author/:name](./author-name)
 
 ## Demo API
 You can use the demo version of this API in this website:
