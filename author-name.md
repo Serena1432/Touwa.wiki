@@ -23,7 +23,8 @@ The `data` object will be an array that contains the sub-objects of all the comi
 | --- | --- | --- |
 | name | `string` | The name of the comic. |
 | link | `string` | The URL leads to the comic page. |
-| other_name | `array(object)` | - `other_names.name (string)`: The other name.<br>- `other_names.link (string)`: The URL leads to search page of the other name. |
+| chapter_status | `string` | The chapter status. |
+| other_names | `array(object)` | - `other_names.name (string)`: The other name.<br>- `other_names.link (string)`: The URL leads to search page of the other name. |
 | tags | `array(object)` | - `tags.name (string)`: The tag name.<br>- `tags.link (string)`: The URL leads to search page of the tag.<br>- `tags.tag (string)`: The code to be used in the `tag` endpoint. |
 | views | `integer` | The comic's current views. |
 
