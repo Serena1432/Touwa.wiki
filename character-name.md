@@ -22,6 +22,7 @@ The `data` object will be an array that contains the sub-objects of all the comi
 | Name | Type | Description |
 | --- | --- | --- |
 | name | `string` | The name of the comic. |
+| id | `integer` | The comic ID. |
 | link | `string` | The URL leads to the comic page. |
 | chapter_status | `string` | The chapter status. |
 | other_names | `array(object)` | - `other_names.name (string)`: The other name.<br>- `other_names.link (string)`: The URL leads to search page of the other name. |
