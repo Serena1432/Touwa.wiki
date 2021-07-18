@@ -20,7 +20,7 @@ The `data` object will contain these parameters below:
 | images | `array(string)` | The URL of all the comic chapter images. |
 
 ## Example success response
-`GET /comic/18617/chapters`
+`GET /read/18617-43363-xem-truyen-chuyen-sinh-den-the-gioi-ly-tuong-cua-toi-ch-3-ban-khong-che`
 
 This response was done by myself in July 18, 2021 at 8:32 AM (GMT +7).
 
