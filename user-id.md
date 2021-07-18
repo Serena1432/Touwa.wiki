@@ -1,17 +1,11 @@
-# `GET` /tag/:tag
+# `GET` /user/:id
 
-* **Description:** Get the comic list of a tag.
+* **Description:** Get full information of an user.
 * **Request Parameters**:
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| tag | `string` | The tag name. |
-
-* **Request Queries**:
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| page | `string/integer` | The comic page you want to search. |
+| id | `string` | The user ID. |
 
 * **Response Parameters:**
 
