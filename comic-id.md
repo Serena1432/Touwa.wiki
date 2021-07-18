@@ -35,7 +35,7 @@ The parameters with the (*) mark means that these parameters are optional.
 | chapters | `array(object)` | - `chapters.name (string)`: The chapter name.<br>- `chapters.link (string)`: The URL leads to the chapter link.<br>- `chapters.upload_date (string)`: The chapter's upload date.<br>- `chapters.code (string)`: The chapter's code to be used in the `read` endpoint. |
 
 ## Example success response
-`/comic/8606`
+`GET /comic/8606`
 
 This response was done by myself in July 17, 2021 at 8:59 PM (GMT +7).
 
