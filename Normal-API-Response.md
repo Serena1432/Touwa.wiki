@@ -11,7 +11,8 @@ This page will explain the normal API response of the Touwa API.
 | `200` (OK) | The request was successful. |
 | `400` (Bad Request) | You made an invalid request. |
 | `404` (Not Found) | Cannot find the resources depended on your request (for example, cannot find a comic in HentaiVN with your given ID) |
-| `500` (Internal Server Error) | Something bad happened in the Touwa API. Please report this issue [in the repository issues part](https://www.github.com/LilShieru/Touwa/issues/new).
+| `500` (Internal Server Error) | Something bad happened in the Touwa API. Please report this issue [in the repository issues part](https://www.github.com/LilShieru/Touwa/issues/new). |
+| `503` (Service Unavailable) | Something bad happened in the HentaiVN website. |
 
 ## Normal error responses
 ```json
