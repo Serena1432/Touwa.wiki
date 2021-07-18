@@ -1,11 +1,11 @@
-# `GET` /doujin/:name
+# `GET` /tag/:tag
 
-* **Description:** Get the comic list of a doujinshi.
+* **Description:** Get the comic list of a tag.
 * **Request Parameters**:
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | `string` | The doujinshi name. |
+| tag | `string` | The tag name. |
 
 * **Request Queries**:
 
