@@ -15,10 +15,10 @@ The `data` object will be an array contains the chapter sub-objects with these p
 
 | Name | Type | Description |
 | --- | --- | --- |
-| name | `string)` | The chapter name.
+| name | `string` | The chapter name.
 | link | `string` | The URL leads to the chapter link. |
 | upload_date | `string` | The chapter's upload date. |
-| code | `string`: The chapter's code to be used in the `read` endpoint. |
+| code | `string` | The chapter's code to be used in the `read` endpoint. |
 
 ## Example success response
 `GET /comic/18617/chapters`
