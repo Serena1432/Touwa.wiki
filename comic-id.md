@@ -17,7 +17,7 @@ The parameters with the (*) mark means that these parameters are optional.
 | --- | --- | --- |
 | name | `string` | The name of the comic. |
 | image_url | `string` | The wallpaper image URL. |
-| uploader | `object` | - `uploader.name (string)`: The name of the uploader.<br>- `uploader.link (string)`: The URL leads to profile page of the uploader.<br>- `uploader.badge (string)`: The uploader's current badge name. |
+| uploaders | `array(object)` | - `uploaders.id (int)`: The name of the uploader.<br>- `uploaders.name (string)`: The name of the uploader.<br> |
 | other_names (*) | `array(object)` | - `other_names.name (string)`: The other name.<br>- `other_names.link (string)`: The URL leads to search page of the other name. |
 | tags | `array(object)` | - `tags.name (string)`: The tag name.<br>- `tags.link (string)`: The URL leads to search page of the tag.<br>- `tags.tag (string)`: The code to be used in the `tag` endpoint. |
 | authors | `array(object)` | - `authors.name (string)`: The author name.<br>- `authors.link (string)`: The URL leads to search page of the author. |
@@ -29,7 +29,6 @@ The parameters with the (*) mark means that these parameters are optional.
 | other_parts (*) | `array(object)` | - `other_parts.name (string)`: The other part comic name.<br>- `doujins.link (string)`: The URL leads to other part comic page. |
 | download_link (*) | `string` | The comic's download URL. |
 | group_external_link (*) | `string` | The external URL of the translation group. |
-| co_uploader (*) | `object` | - `co_uploader.name (string)`: The name of the co-uploader.<br>- `co_uploader.link (string)`: The URL leads to profile page of the co-uploader. |
 | likes | `integer` | The comic's current likes. |
 | dislikes | `integer` | The comic's current dislikes. |
 | chapters | `array(object)` | - `chapters.name (string)`: The chapter name.<br>- `chapters.link (string)`: The URL leads to the chapter link.<br>- `chapters.upload_date (string)`: The chapter's upload date.<br>- `chapters.code (string)`: The chapter's code to be used in the `read` endpoint. |
