@@ -36,21 +36,23 @@ The parameters with the (*) mark means that these parameters are optional.
 ## Example success response
 `GET /comic/8606`
 
-This response was done by myself in July 17, 2021 at 8:59 PM (GMT +7).
+This response was done by myself in July 19, 2021 at 6:19 PM (GMT +7).
 
 ```json
 {
     "success": true,
     "url": "https://hentaivn.tv/8606-doc-truyen-.html",
-    "ping": "335ms",
+    "ping": "637ms",
     "data": {
         "name": "Tôi Cứu Được Một Bé Elf Loli Ở Thế Giới Khác",
         "image_url": "https://t.htvncdn.net/images/190/zx-toi-cuu-duoc-mot-be-elf-loli-o-the-gioi-khac.jpg",
-        "uploader": {
-            "name": "Hagito Neko",
-            "link": "https://hentaivn.tv/user-11066",
-            "badge": "Like Bạc"
-        },
+        "uploaders": [{
+            "id": 11066,
+            "name": "Hagito Neko"
+        }, {
+            "id": 6939,
+            "name": "NekoRakuen"
+        }],
         "other_names": [{
             "name": "Isekai de Loli Elf Tasuketara Kou Natta",
             "link": "https://hentaivn.tv/ten-khac/isekai+de+loli+elf+tasuketara+kou+natta"
@@ -101,18 +103,14 @@ This response was done by myself in July 17, 2021 at 8:59 PM (GMT +7).
         }],
         "credits": "Trans: Hagito Neko + Snowrita Irine | Edit: NekoRakuen",
         "completed": true,
-        "views": 177651,
+        "views": 178079,
         "other_parts": [{
             "name": "Tôi Cứu Được Một Bé Elf Loli Ở Thế Giới Khác Ep.100",
             "link": "https://hentaivn.tv/11117-doc-truyen-toi-cuu-duoc-mot-be-elf-loli-o-the-gioi-khac-ep-100.html"
         }],
         "group_external_link": "https://www.facebook.com/LoliRulesTheWorldTeam/",
-        "co_uploader": {
-            "name": "NekoRakuen",
-            "link": "https://hentaivn.tv/user-6939"
-        },
         "description": "Kể từ 1 tuần tôi đến thế giới khác, tại đây tôi đã trở thành một mạo hiểm giả, trong lúc làm nhiệm vụ tôi đã cứu được một bé elf loli.",
-        "likes": 1482,
+        "likes": 1483,
         "dislikes": 51,
         "chapters": [{
             "name": "Oneshot",
